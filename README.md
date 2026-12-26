@@ -13,6 +13,9 @@
 
 </div>
 
+![TruthLens](preview-truthlens.png)
+
+
 ---
 
 ## 📑 Table of Contents
@@ -40,12 +43,6 @@
 - 🌐 **Full Arabic NLP pipeline** — cleaning, normalization, stopword removal, ISRI stemming
 - 🎨 **Professional dark-themed UI** — built with custom CSS and Space Mono / Sora fonts
 - ⚡ **Single-click analysis** with animated progress feedback
-
----
-
-## 🎬 Live Demo
-
-> *(Add your Streamlit Cloud / Hugging Face Spaces deployment link here)*
 
 ---
 
@@ -214,7 +211,7 @@ Arabic-Fake-News-Detection/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/Arabic-Fake-News-Detection.git
+git clone https://github.com/Mahmoud-Mansour5/Arabic_Fake_News_Detector.git
 cd Arabic-Fake-News-Detection
 ```
 
